@@ -1,4 +1,4 @@
-# Дед против Чужого · v.1.0
+# Дед против Чужого · v1.2
 
 [Играть в браузере](https://likhoyart.github.io/ded-protiv-chuzhogo/)
 
@@ -12,4 +12,4 @@
 
 ## Сборка
 
-GitHub Pages собирает единый HTML из четырёх фрагментов в `_includes` с помощью Jekyll. Порядок задаёт `index.html`.
+GitHub Pages собирает страницу из фрагментов в `_includes` по шаблону `index.html`. Радио загружает музыку из `assets/radio` по мере необходимости.
